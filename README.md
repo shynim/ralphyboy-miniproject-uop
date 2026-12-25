@@ -1,6 +1,10 @@
 # Ralphy Boy: University Mini Project
 
+**1st Runner-Up, DEXTRON 2024 Fast Line Following Robotic Competition**
+
 Firmware for a fast line-following robot, built as a mini project at the University of Peradeniya. Two sensor arrays let it recognise straight sections and speed up on them, then slow down for curves.
+
+<img src="docs/robot.jpg" alt="The line follower with its two QTR sensor arrays" width="480">
 
 ## How it works
 
